@@ -1,0 +1,9 @@
+torch>=2.0.0
+numpy<2.0.0
+pretty_midi
+mido
+tqdm
+scipy
+scikit-learn
+matplotlib
+pandas
